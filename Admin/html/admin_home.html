@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Home</title>
+    <link rel="stylesheet" href="/assign/Admin/css/admin_home.css">
+</head>
+
+<body>
+    <header>
+        <img src="/assign/image/logo.png" alt="DEJAF logo">
+        <div>
+            <h1>DEJAF</h1>
+            <p>ONLINE MARKETPLACE</p>
+        </div>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#shopkeepers">Shopkeepers</a>
+        <a href="#products">Products</a>
+        <a href="#orders">Orders</a>
+        <a href="/assign/home.html">Customer Site</a>
+        <a href="/assign/profile.html">Profile</a>
+    </nav>
+    <section id="home">
+        <h2>Admin Dashboard</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Products</h3>
+                <p id="count-products">0</p>
+            </div>
+            <div class="card">
+                <h3>Orders</h3>
+                <p id="count-orders">0</p>
+            </div>
+            <div class="card">
+                <h3>Customers</h3>
+                <p id="count-customers">0</p>
+            </div>
+            <div class="card">
+                <h3>New Carts Today</h3>
+                <p id="count-carts">0</p>
+            </div>
+            <div class="card">
+                <h3>Products Added Today</h3>
+                <p id="count-added">0</p>
+            </div>
+        </div>
+    </section>
+    <section id="shopkeepers">
+        <h2>Products Added by Shopkeepers</h2>
+        <p>Example data for today</p>
+        <table>
+            <thead><tr><th>Shopkeeper</th><th>Products Added</th></tr></thead>
+            <tbody id="shopkeeper-counts"></tbody>
+        </table>
+    </section>
+    <section id="products">
+        <h2>Products</h2>
+        <table>
+            <thead><tr><th>Product</th><th>Shopkeeper</th></tr></thead>
+            <tbody id="product-list"></tbody>
+        </table>
+    </section>
+    <section id="orders">
+        <h2>Orders</h2>
+        <table>
+            <thead><tr><th>Order</th></tr></thead>
+            <tbody id="order-list"></tbody>
+        </table>
+    </section>
+    <script src="/assign/Admin/js/admin_home.js"></script>
+</body>
+
+</html>
+

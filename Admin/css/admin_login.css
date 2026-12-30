@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+
+    background-color:rgba(45, 30, 20, 0.15);
+     
+}
+
+
+
+
+.header {
+    width: 100%;
+    padding: 10px; 
+    display: flex; 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: #1f7560;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    color: #1f7560;
+    text-decoration: none;
+}
+
+.brand .logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-icon {
+    width: 70px;
+    height: 50px;
+}
+
+.logo h1 {
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.logo p {
+    font-size: 10px;
+}
+
+
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+}
+
+
+
+.welcome {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    
+    font-size: 32px;
+    color:#1f7560;
+    margin: 10px;
+}
+
+.welcome p {
+    font-size: 13px;
+    color: #1f7560;
+}
+
+
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: flex;
+    font-size: 13px;
+    color: #1f7560;
+    margin: 7px ;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e2d4c8;
+    background-color: #ffffff;
+    font-size: 13px;
+    border-radius: 10px;
+}
+
+
+.options {
+    display: flex;
+    margin: 18px;
+    font-size: 12px;
+}
+
+
+
+.options a {
+    color: #53042d;
+    text-decoration: none;
+}
+
+
+
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #1f7560;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #084334;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+.signup a {
+    color: #722ea6;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.back-main {
+    display: block;
+    margin-top: 12px;
+    color: #1f7560;
+    font-size: 13px;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+        
+.options1 {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background-color: #869390;
+    padding: 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    width: 160px;
+}

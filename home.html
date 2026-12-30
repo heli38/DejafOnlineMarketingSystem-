@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Home</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            <img src="image/logo.png" alt="Dejaf Logo" class="logo-icon">
+
+            <div>
+                <h2>DEJAF</h2>
+                <p>ONLINE MARKETPLACE</p>
+            </div>
+        </div>
+        <div class="search-container">
+            <img src="image/search.png" alt="Search Icon" class="Search-icon">
+            <input id="product-search" class="search" type="search" placeholder="Search products...">
+        </div>
+
+        <div class="actions">
+            <a href="cart.html" class="cart-link">
+                <img src="image/download (11).png" alt="cart" class="cart">
+                <span id="cart-count">0</span>
+            </a>
+            <a href="profile.html"><img src="image/profile.png" class="profile" alt="Profile"></a>
+        </div>
+
+
+
+    </header>
+
+    <div>
+        <nav class="nav">
+            <a class="active" href="#">Home</a>
+            <details>
+                <summary>Categories</summary>
+                <ul>
+                    <li><a class="category-link" data-category="all" href="#products">All Categories</a></li>
+                    <li><a class="category-link" data-category="electronics" href="#products">Electronics</a></li>
+                    <li><a class="category-link" data-category="fashion" href="#products">Fashion</a></li>
+                    <li><a class="category-link" data-category="beauty" href="#products">Beauty</a></li>
+                    <li><a class="category-link" data-category="home" href="#products">Home & Living</a></li>
+                    <li><a class="category-link" data-category="groceries" href="#products">Groceries</a></li>
+                    <li><a class="category-link" data-category="accessories" href="#products">Accessories</a></li>
+                </ul>
+            </details>
+            <a href="#products">Products</a>
+            <a href="company-login.html">Companies</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+
+
+
+    <div class="content">
+        <div class="hero">
+            <div class="hero-text">
+                <p class="small">NEW IN</p>
+                <h2>Many Shops.<br>One Market.</h2>
+                <p>Find products from local companies and order with ease.</p>
+                <button><a href="#products">SHOP NOW</a></button>
+            </div>
+
+        </div>
+
+
+
+        <div id="categories">
+            <h2 class="title">SHOP BY CATEGORY</h2>
+            <div class="categories">
+                <div>
+                    <a class="category" href="#">
+
+                        <img class="circle" src="image/photo_2026-12-23_11-05-04.jpg" alt="Clothing">
+
+                        <p>Clothing</p>
+                    </a>
+                </div>
+                <div>
+                    <a class="category" href="#">
+
+                        <img class="circle" src="image/photo_2026-12-23_11-05-06 (2).jpg" alt="Electronics">
+
+                        <p>Electronics</p>
+                    </a>
+                </div>
+                <div>
+                    <a class="category" href="#">
+
+                        <img class="circle" src="image/photo_2026-12-23_11-05-06.jpg" alt="Furniture">
+
+                        <p>Home & Living</p>
+                    </a>
+                </div>
+                <div>
+                    <a class="category" href="#">
+
+                        <img class="circle" src="image/photo_2026-12-23_11-05-03 (3).jpg" alt="Beauty">
+
+                        <p>Beauty</p>
+                    </a>
+                </div>
+                <div>
+                    <a class="category" href="#">
+
+                        <img class="circle" src="image/photo_2026-12-23_11-05-07.jpg" alt="Groceries">
+
+                        <p>Groceries</p>
+                    </a>
+                </div>
+                <div>
+                    <a class="category" href="#">
+                        <img class="circle" src="image/photo_2026-12-23_11-05-02 (3).jpg" alt="Gifts">
+
+                        <p>Accessories</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="offer">
+            <div class="offer-text">
+                <p class="small">LIMITED TIME OFFER</p>
+                <h2>Up to 30% Off<br>on Best Sellers</h2>
+                <p>Buy more, spend less.</p>
+                <a class="button light" href="#products">SHOP THE SALE</a>
+            </div>
+            <div class="offer-picture">
+                <img class="picture3" src="image/photo_2026-12-23_11-05-03 (3).jpg" alt="">
+            </div>
+
+            <div class="offer-text1">
+                <p class="small">LIMITED TIME OFFER</p>
+                <h2>Up to 35% Off<br>on Best Sellers</h2>
+                <p>Buy more, spend less.</p>
+                <a class="button light1" href="#products">SHOP THE SALE</a>
+            </div>
+            <div class="offer-picture1">
+                <img class="picture3" src="image/photo_2026-12-23_11-05-02 (2).jpg" alt="">
+            </div>
+        </div>
+
+        <div id="products">
+            <h2 class="title">BEST SELLERS</h2>
+            <div class="products">
+                <div class="card" data-category="accessories">
+                    <div class="picture">
+                        <img class="picture1" src="image/photo_2026-12-23_11-05-03.jpg" alt="">
+                    </div>
+                    <h3>Leather Hand Bag</h3>
+                    <p class="company">Abc Leather · <span class="open">Open</span></p>
+                    <p class="price">1,200 ETB</p>
+                    <p class="stock">In stock</p>
+                    <button type="button">Add to Cart</button>
+                </div>
+                <div class="card" data-category="electronics">
+                    <div class="picture">
+                        <img class="picture2" src="image/photo_2026-12-23_11-04-53.jpg" alt="">
+                    </div>
+                    <h3>Wireless Headphones</h3>
+                    <p class="company">City Electronics · <span class="open">Open</span></p>
+                    <p class="price">1,850 ETB</p>
+                    <p class="stock">In stock</p>
+                    <button type="button">Add to Cart</button>
+                </div>
+                <div class="card" data-category="home">
+                    <div class="picture">
+                        <img class="picture1" src="image/photo_2026-12-23_11-05-04 (2).jpg" alt="">
+                    </div>
+                    <h3>Coffee Cup Set</h3>
+                    <p class="company">Home Craft · <span class="open">Open</span></p>
+                    <p class="price">650 ETB</p>
+                    <p class="stock">In stock</p>
+                    <button type="button">Add to Cart</button>
+                </div>
+                <div class="card" data-category="fashion">
+                    <div class="picture">
+                        <img class="picture2" src="image/photo_2026-12-23_11-05-14 (2).jpg" alt="">
+                    </div>
+                    <h3>Casual Sneakers</h3>
+                    <p class="company">Step Shoes · <span class="closed">Closed</span></p>
+                    <p class="price">2,300 ETB</p>
+                    <p class="stock">Out of stock</p>
+                    <button type="button" disabled>Not Available</button>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer id="contact">
+        <div>
+            <h3>Dejaf Market</h3>
+            <p>Connecting companies and customers.</p>
+        </div>
+        <div>
+            <h4>QUICK LINKS</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4> FEATURES</h4>
+            <dl>
+                <dt><b>Open / Closed</b></dt>
+                <dd>Know before you order</dd>
+
+                <dt><b>Many Companies</b></dt>
+                <dd>All in one place</dd>
+                <dt><b>Delivery Option</b></dt>
+                <dd>Fee based on distance</dd>
+
+                <dt><b>Availability</b></dt>
+                <dd>See what is in stock</dd>
+            </dl>
+
+        </div>
+
+    </footer>
+    <p class="copyright">dev: beki, helen, ruth, kirubel, yosph, kebeki</p>
+    <script src="search.js"></script>
+    <script src="cart.js"></script>
+</body>
+
+</html>
+
+<a href="Admin/html/admin_login.html"></a>
